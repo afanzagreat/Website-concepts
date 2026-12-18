@@ -2,13 +2,15 @@
 
 Everything on the sites comes from each business's own website or a public listing. Anything I couldn't verify is listed below, so you can confirm it in the pitch call (it's also a good conversation opener).
 
+**Version 2 (December 2026):** all twenty sites were redesigned in a quieter editorial style. Decorative shapes, badges, pills, marquees, counters, the preloader and slogan copy were removed. Headlines now say plainly what each business is and where it is. Gallery captions only describe what the footage shows.
+
 ## 1. Y Sied Goffi, Carmarthen
 - **Fixes:** Wix placeholder phone (123-456-7890), email and social links; address missing "9".
 - **Confirm:** Sunday hours (shown as closed); postcode; menu prices (their site lists none). Cocktails "2 for £15" and the December events are taken from their site.
 
 ## 2. House of Flavours, Reading
 - **Fixes:** gambling/casino spam injected across the homepage and footer. **Tell them their site has probably been hacked.** That alone is a strong opener.
-- **Confirm:** **Opening hours** (not published anywhere I could find; shown as "12pm – late" daily). Menu descriptions are my own wording around their signature dish names. "Order takeaway" links to their existing ordering page.
+- **Confirm:** **Opening hours** (not published anywhere I could find). The site says it opens at 12pm and asks people to call for the closing time. Menu descriptions are my own wording around their signature dish names. "Order takeaway" links to their existing ordering page.
 
 ## 3. The Barber Shop, Waterford
 - **Fixes:** "Insert Image Here" placeholders next to every service.
@@ -40,7 +42,7 @@ Everything on the sites comes from each business's own website or a public listi
 
 ## 10. Slice of India, Derby
 - **Fixes:** 2018 Gourmet Society notice still live; empty "offers" page; stale Valentine's copy.
-- **Confirm:** buffet prices and hours come from their contact page; December prices differ.
+- **Confirm:** buffet prices and hours come from their contact page; December prices differ. Bank holiday Mondays (4pm–9pm) are shown as a note under the hours.
 
 ---
 **All sites:** remove the `noindex` tag and the "design concept" footer line at launch, and connect the forms to a real form service.
@@ -77,7 +79,7 @@ None of these businesses has a working website right now, so their sites are bui
 
 ## 17. Caribbean Flavas, Salford
 - **Fixes:** domain doesn't resolve.
-- **Confirm:** **hours unknown**. Dishes come from listings (jerk chicken, curry goat, curried mutton, saltfish fritters, rice 'n' peas, plantain); "Brown Stew Chicken" is an assumption. Prices are linked to Uber Eats. Catering is assumed from the company name ("…Catering Service Ltd").
+- **Confirm:** **hours unknown**. Dishes come from listings (jerk chicken, curry goat, curried mutton, saltfish fritters, rice and peas, plantain); nothing beyond these is shown. Prices are linked to Uber Eats. Catering is assumed from the company name ("…Catering Service Ltd").
 
 ## 18. Pacamara, Dundee
 - **Fixes:** menu PDF 404s; root page says "coming soon".

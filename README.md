@@ -1,6 +1,6 @@
 # Website Concepts: 20 Local Business Redesigns
 
-Twenty motion-led, mobile-first website concepts for pitching. Each one is a single static `index.html` (CSS and JS inline) with its own `media/` folder of optimised looping videos. No build step and no dependencies.
+Twenty mobile-first website concepts for pitching, built around video. Each one is a single static `index.html` (CSS and JS inline) with its own `media/` folder of optimised looping videos. No build step and no dependencies.
 
 | # | Concept | Folder |
 |---|---------|--------|
@@ -47,10 +47,10 @@ Netlify Drop (drag the folder onto app.netlify.com/drop) and Vercel also work, w
 
 ## What's in each site
 
-- Full-screen or framed hero video (1080p on desktop, 720p on mobile, chosen automatically), seamless loops
-- Preloader curtain, line-by-line headline reveal, scroll-linked text reveal, counters, marquee, parallax video band
-- Live **"Open now / Opens tomorrow 9am"** status (or "Call for today's hours" where a business doesn't publish them) and today's row highlighted, calculated in the business's own time zone
-- Tabbed menu or price list, map embed, booking/enquiry form, sticky mobile action bar (Call · Directions · Book)
+- A full-screen, split or two-up hero video (1080p on desktop, 720p on mobile, chosen automatically), with seamless loops and a textless full-width video break further down the page
+- A restrained editorial layout: rectangles and hairline rules only, no decorative shapes, badges or gimmicks. Motion is limited to the footage, one headline reveal and gentle fade-ins
+- Live **"Open now / Opens tomorrow at 9am"** status (or "Call for today's hours" where a business doesn't publish them) and today's row marked, calculated in the business's own time zone
+- A two-column menu or price list, map embed, booking or enquiry form, and a mobile action bar (Call · Directions · Book)
 - Accessible: skip link, keyboard focus styles, `prefers-reduced-motion` support, semantic headings
 - Fonts self-hosted (Fontsource, SIL Open Font License); no third-party scripts
 
