@@ -1,0 +1,55 @@
+# Website Concepts: 10 Local Business Redesigns
+
+Ten motion-led, mobile-first website concepts for pitching. Each one is a single static `index.html` (CSS and JS inline) with its own `media/` folder of optimised looping videos. No build step and no dependencies.
+
+| # | Concept | Folder |
+|---|---------|--------|
+| 1 | Y Sied Goffi, Carmarthen | `y-sied-goffi/` |
+| 2 | House of Flavours, Reading | `house-of-flavours/` |
+| 3 | The Barber Shop, Waterford | `the-barber-shop-waterford/` |
+| 4 | Geo Café, Caversham & Henley | `geo-cafe/` |
+| 5 | Simla, Newcastle | `simla-newcastle/` |
+| 6 | The Italian Way, Cardiff | `the-italian-way/` |
+| 7 | The Sandwich Shop, Chelmsford | `the-sandwich-shop-chelmsford/` |
+| 8 | The Cutting Crew, Wigan | `the-cutting-crew-wigan/` |
+| 9 | Red Diner, Newcastle | `red-diner-newcastle/` |
+| 10 | Slice of India, Derby | `slice-of-india-derby/` |
+
+`index.html` at the root is a showcase page linking all ten.
+
+## Publish on GitHub Pages (free)
+
+1. Create a new **public** repository on GitHub (e.g. `website-concepts`).
+2. Upload everything in this folder. You can drag and drop it on github.com, but it works more reliably with git:
+   ```bash
+   cd website-concepts
+   git init && git add . && git commit -m "Website concepts"
+   git branch -M main
+   git remote add origin https://github.com/YOUR-USERNAME/website-concepts.git
+   git push -u origin main
+   ```
+3. In the repo, go to **Settings → Pages**, set **Source: Deploy from a branch**, then choose **Branch: main / (root)** and save.
+4. After a minute or two your sites are live:
+   - Showcase: `https://YOUR-USERNAME.github.io/website-concepts/`
+   - Each concept: `https://YOUR-USERNAME.github.io/website-concepts/geo-cafe/` (and so on)
+
+Netlify Drop (drag the folder onto app.netlify.com/drop) and Vercel also work, with no settings to change.
+
+## What's in each site
+
+- Full-screen or framed hero video (1080p on desktop, 720p on mobile, chosen automatically), seamless loops
+- Preloader curtain, line-by-line headline reveal, scroll-linked text reveal, counters, marquee, parallax video band
+- Live **"Open now / Opens tomorrow 9am"** status and today's row highlighted, calculated in the business's own time zone
+- Tabbed menu or price list, map embed, booking/enquiry form, sticky mobile action bar (Call · Directions · Book)
+- Accessible: skip link, keyboard focus styles, `prefers-reduced-motion` support, semantic headings
+- Fonts self-hosted (Fontsource, SIL Open Font License); no third-party scripts
+
+## Before handing a site over to a client
+
+- Remove the `noindex` meta tag in the `<head>` and the "Design concept… not the official website" line in the footer.
+- Forms currently open the visitor's email app, pre-filled (there's no server). For real submissions, point the form at Formspree, Basin, Netlify Forms or similar.
+- Check the details flagged in `PITCH-NOTES.md`. A few hours, prices and menu items need confirming with each owner.
+
+## Credits
+
+Stock footage: [Mixkit](https://mixkit.co), free licence, commercial use allowed.
