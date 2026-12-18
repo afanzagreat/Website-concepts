@@ -1,6 +1,6 @@
-# Website Concepts: 10 Local Business Redesigns
+# Website Concepts: 20 Local Business Redesigns
 
-Ten motion-led, mobile-first website concepts for pitching. Each one is a single static `index.html` (CSS and JS inline) with its own `media/` folder of optimised looping videos. No build step and no dependencies.
+Twenty motion-led, mobile-first website concepts for pitching. Each one is a single static `index.html` (CSS and JS inline) with its own `media/` folder of optimised looping videos. No build step and no dependencies.
 
 | # | Concept | Folder |
 |---|---------|--------|
@@ -14,8 +14,18 @@ Ten motion-led, mobile-first website concepts for pitching. Each one is a single
 | 8 | The Cutting Crew, Wigan | `the-cutting-crew-wigan/` |
 | 9 | Red Diner, Newcastle | `red-diner-newcastle/` |
 | 10 | Slice of India, Derby | `slice-of-india-derby/` |
+| 11 | Allouez Cafe, Green Bay WI | `allouez-cafe/` |
+| 12 | Tortilleria Hernandez, Sioux Falls SD | `tortilleria-hernandez/` |
+| 13 | C&L Don't Need No Sauce BBQ, Louisville KY | `cl-dont-need-no-sauce-bbq/` |
+| 14 | Dragonfly Bistro, Aberystwyth | `dragonfly-bistro/` |
+| 15 | Cafe On The Green, Oldham | `cafe-on-the-green-oldham/` |
+| 16 | L's Coffee & Book Shop, Conwy | `ls-coffee-and-books-conwy/` |
+| 17 | Caribbean Flavas, Salford | `caribbean-flavas-salford/` |
+| 18 | Pacamara, Dundee | `pacamara-dundee/` |
+| 19 | Fragola, Acton | `fragola-acton/` |
+| 20 | The Golden Curry, Southsea | `the-golden-curry-southsea/` |
 
-`index.html` at the root is a showcase page linking all ten.
+`index.html` at the root is a showcase page linking all twenty.
 
 ## Publish on GitHub Pages (free)
 
@@ -39,7 +49,7 @@ Netlify Drop (drag the folder onto app.netlify.com/drop) and Vercel also work, w
 
 - Full-screen or framed hero video (1080p on desktop, 720p on mobile, chosen automatically), seamless loops
 - Preloader curtain, line-by-line headline reveal, scroll-linked text reveal, counters, marquee, parallax video band
-- Live **"Open now / Opens tomorrow 9am"** status and today's row highlighted, calculated in the business's own time zone
+- Live **"Open now / Opens tomorrow 9am"** status (or "Call for today's hours" where a business doesn't publish them) and today's row highlighted, calculated in the business's own time zone
 - Tabbed menu or price list, map embed, booking/enquiry form, sticky mobile action bar (Call · Directions · Book)
 - Accessible: skip link, keyboard focus styles, `prefers-reduced-motion` support, semantic headings
 - Fonts self-hosted (Fontsource, SIL Open Font License); no third-party scripts

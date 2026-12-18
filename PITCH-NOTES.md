@@ -44,3 +44,49 @@ Everything on the sites comes from each business's own website or a public listi
 
 ---
 **All sites:** remove the `noindex` tag and the "design concept" footer line at launch, and connect the forms to a real form service.
+
+---
+
+# Batch 2: concepts 11–20
+
+None of these businesses has a working website right now, so their sites are built from public listings (Facebook, food-hygiene records, review sites, delivery apps). Anything I couldn't verify is listed below.
+
+## 11. Allouez Cafe, Green Bay WI
+- **Fixes:** domain hijacked: casino/slot spam on /contact and /hours.
+- **Confirm:** **hours** (listings conflict, so the site says "Call for today's hours"). Menu items are a **sample** built from listings (breakfast all day, meatloaf, baked chicken, fish, tuna/chicken salad, homemade desserts). Fish fry is listed by Travel Wisconsin, so confirm the day. "Under new ownership / hiring" comes from their Oct 2026 Facebook post.
+
+## 12. Tortilleria Hernandez, Sioux Falls SD
+- **Fixes:** domain shows Turkish betting ads.
+- **Confirm:** Mon–Fri 9:30–5:30 comes from a published listing; **weekend hours unknown** (site says "call ahead"). Menu shows the customer favourites named on review sites, with no prices. Check whether they take cards (one listing says no).
+
+## 13. C&L Don't Need No Sauce BBQ, Louisville KY
+- **Fixes:** domain shows an unrelated page with an Illinois phone number.
+- **Confirm:** menu beyond ribs and homemade sides is generic (**sample**). Hours (Thu–Sat 11–7, Sun 11–5) come from their Oct 2026 Facebook post. Use (502) 916-6011, not the transposed number in one post.
+
+## 14. Dragonfly Bistro, Aberystwyth
+- **Fixes:** domain is a bare hosting placeholder.
+- **Confirm:** hours Wed–Sun 11–4 (Christmas hours differ). Menu items come from reviews (vegan fishcake, cheesecake brownie, Tropical smoothie, vegan ice cream). "5.0 from 300+" is from Spinach.guide.
+
+## 15. Cafe On The Green, Oldham
+- **Fixes:** domain returns HTTP 402.
+- **Confirm:** **the menu is a sample** (only Scotch pancakes and evening/delivery service are verified). **Hours unknown.** 5-star hygiene rating is verified (Jan 2026).
+
+## 16. L's Coffee & Book Shop, Conwy
+- **Fixes:** domain parked "for sale".
+- **Confirm:** **hours unknown**. Menu items come from reviews (rarebit, veggie breakfast bap, club wrap, halloumi fries, matcha). Quiz nights come from a listing, so confirm they're still weekly. No email published (phone only).
+
+## 17. Caribbean Flavas, Salford
+- **Fixes:** domain doesn't resolve.
+- **Confirm:** **hours unknown**. Dishes come from listings (jerk chicken, curry goat, curried mutton, saltfish fritters, rice 'n' peas, plantain); "Brown Stew Chicken" is an assumption. Prices are linked to Uber Eats. Catering is assumed from the company name ("…Catering Service Ltd").
+
+## 18. Pacamara, Dundee
+- **Fixes:** menu PDF 404s; root page says "coming soon".
+- **Confirm:** hours shown as **9–5 daily** (one source), so check them. Dishes come from press and posts (Colombian eggs, Korean chicken waffles, salmon waffle benny, fried chicken burger). The "#2 in The Herald's top 15 brunches" claim is cited by Dundee.com.
+
+## 19. Fragola, Acton
+- **Fixes:** domain returns no usable page.
+- **Confirm:** gelato/coffee prices come from **Deliveroo** and may differ in store (the site says so). **Hours unknown.** The contact email is a personal Yahoo address published by Acton BID, so ask if they'd prefer another.
+
+## 20. The Golden Curry, Southsea
+- **Fixes:** domain doesn't resolve.
+- **Confirm:** **menu is a sample of standard dishes**. **Hours unknown.** One directory labels it "permanently closed", but their Facebook says "Open now" and there are 2026 reviews. **Call before pitching.**
